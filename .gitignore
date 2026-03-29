@@ -1,0 +1,50 @@
+# API keys
+.env
+local.properties
+
+# Python
+__pycache__/
+*.pyc
+.tts_cache/
+
+# Generated audio files
+*.wav
+*.mp3
+dubbed_output/
+rpg_quest_audio/
+combat_barks/
+fantasy_rpg_audio/
+audiobook_fantasy/
+drama_en_dub/
+drama_batch/
+audiobook_*/
+vocab_drill/
+spanish_lessons/
+dialogue_practice/
+course_audio/
+ivr_prompts/
+ivr_dynamic/
+ivr_multilang/
+tech_review/
+story_telling/
+daily_tips/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Android
+android/NoizTTSDemo/.gradle/
+android/NoizTTSDemo/build/
+android/NoizTTSDemo/app/build/
+android/NoizTTSDemo/local.properties
+*.apk
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
