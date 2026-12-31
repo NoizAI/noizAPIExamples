@@ -23,6 +23,7 @@ Production-ready examples for integrating the [Noiz.ai](https://noiz.ai) Text-to
 noizAPIExamples/
 ├── python/                            # Python examples
 │   ├── basic/                         # Core API usage
+│   ├── livekit_agent/                 # LiveKit Agents v1.x voice assistant and TTS plugin
 │   ├── video_dubbing/                 # Video dubbing service
 │   ├── game_dubbing/                  # Game NPC voice generation
 │   ├── short_drama_translation/       # Short drama translation & dubbing
@@ -48,6 +49,10 @@ noizAPIExamples/
 ```
 
 ## Quick start
+
+For a real-time Python voice assistant, follow the [LiveKit Agents + Noiz TTS quick start](python/livekit_agent/README.md). The example includes a TTS adapter and offline tests.
+
+To use Noiz from a coding assistant, connect to [hosted Voice MCP](https://developers.noiz.ai/guides/voice-mcp?utm_source=github_examples).
 
 ### 1. Get an API key
 
